@@ -11698,3 +11698,19 @@
     "patch": 2
   }
 }
+},
+{
+  "chainId": 101,
+  "address": "Bg2mB1iu9KBCEgw2oSaugHWFV8gBfcicVd3TMJhpump",
+  "symbol": "Critterz",
+  "name": "Critterz",
+  "decimals": 9,
+  "logoURI": "https://i.imgur.com/yourlogo.png",
+  "tags": ["community", "memecoin", "ai"],
+  "extensions": {
+    "website": "https://www.theverge.com/news/773584/openai-animated-feature-film-critterz",
+    "twitter": "https://x.com/Critterz80?t=bXUetntRFOSW_qFkPNSP9A&s=09",
+    "tiktok": "https://www.tiktok.com/@critterz8",
+    "description": "Critterz is a community-driven meme coin inspired by the upcoming AI-powered animated film Critterz. It celebrates the fusion of artificial intelligence, creativity, and crypto culture, bringing the adorable digital creatures from the screen to the blockchain."
+  }
+  ]
